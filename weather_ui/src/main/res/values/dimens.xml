@@ -1,0 +1,23 @@
+<resources>
+    <dimen name="progress_indicator_size">44dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_extra_small">4dp</dimen>
+
+    <dimen name="spacer_height_large">24dp</dimen>
+    <dimen name="spacer_height_medium">16dp</dimen>
+
+    <dimen name="icon_size_large">32dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_small">16dp</dimen>
+
+    <dimen name="card_corner_radius">16dp</dimen>
+
+    <dimen name="font_size_display">100sp</dimen>
+    <dimen name="font_size_headline">24sp</dimen>
+    <dimen name="font_size_title">20sp</dimen>
+    <dimen name="font_size_body_large">18sp</dimen>
+    <dimen name="font_size_body">16sp</dimen>
+    <dimen name="font_size_caption">14sp</dimen>
+</resources>

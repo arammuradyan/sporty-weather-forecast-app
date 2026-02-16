@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="temperature_format">%1$s\u00B0C</string>
+    <string name="percent_format">%1$s%%</string>
+    <string name="error_text">No results found.\nTry another search.</string>
+    <string name="location_content_description">Location</string>
+    <string name="daily_forecast_prefix">Daily forecast\u00A0</string>
+    <string name="daily_forecast_title">24-hour forecast</string>
+    <string name="precipitation_content_description">Precipitation</string>
+    <string name="weekly_forecast_title">7-day forecast</string>
+    <string name="weather_icon_content_description">Weather condition icon</string>
+    <string name="current">Show current</string>
+</resources>
